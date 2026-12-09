@@ -45,7 +45,7 @@ No data leaves the user's machine because of the skill itself. The skill never t
 
 ## External services
 
-None at runtime. Distribution through GitHub (plugin marketplace) and [skills.sh](https://skills.sh/).
+None at runtime. Distribution through GitHub (plugin marketplace). Publication on [skills.sh](https://skills.sh/) is pending (see [ROADMAP](ROADMAP.md)).
 
 ## Decisions
 

@@ -7,7 +7,7 @@ Any owner of a web app, without UX knowledge, can audit its usability: the skill
 ## Steps
 
 1. Write `SKILL.md` with the method and its references — in progress
-2. Try it on two other repositories of the owner and fold the lessons back into the skill — pending
+2. Try it on more repositories of the owner and fold the lessons back into the skill — in progress (one trial on a second app is done, see README; more pending)
 3. Publish it on skills.sh — pending
 
 ## Deferred Backlog
